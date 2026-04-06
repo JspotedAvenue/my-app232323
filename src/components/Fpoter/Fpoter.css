@@ -1,0 +1,14 @@
+.Fpoter {
+  display: flex;
+  align-items: center; 
+  gap: 10px; 
+}
+
+.fpoter-img {
+  width: 100px;
+  height: auto;
+}
+
+.fpoter-text {
+  font-size: 16px;
+}
